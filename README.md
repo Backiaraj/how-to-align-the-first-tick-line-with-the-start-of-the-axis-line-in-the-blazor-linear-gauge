@@ -33,14 +33,19 @@ The sample uses the Blazor Linear Gauge component with customization applied dur
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `LinearGaugeAxisLineSample.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd how-to-align-the-first-tick-line-with-the-start-of-the-axis-line-in-the-blazor-linear-gauge
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
